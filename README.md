@@ -1,7 +1,5 @@
 
 
----
-
 # Smart Surveillance System
 
 ## Behind the Idea
@@ -82,4 +80,3 @@ You can tweak the system behavior using:
 
 -Sai Vignesh Raj M, 
  GitHub: [ @SaiVignesh45](https://github.com/SaiVignesh45)
----
