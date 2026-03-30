@@ -1,5 +1,3 @@
-
-
 # Smart Surveillance System
 
 ## Behind the Idea
@@ -73,7 +71,7 @@ You can tweak the system behavior using:
 * `SIMILARITY_THRESHOLD` → sensitivity to motion
 * `DETECTION_INTERVAL` → detection frequency
 
-## Credits
+## Credit
 
 -Gokulramanan V, 
  GitHub: [ @Feininon](https://github.com/Feininon)
